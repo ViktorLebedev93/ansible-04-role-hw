@@ -1,0 +1,15 @@
+---
+clickhouse:
+  hosts:
+    clickhouse-01:
+      ansible_host: 10.1.15.157
+
+vector:
+  hosts:
+    vector-01:
+      ansible_host: 10.1.15.157
+
+lighthouse:
+  hosts:
+    lighthouse-01:
+      ansible_host: 10.1.15.157
